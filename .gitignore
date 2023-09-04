@@ -16,3 +16,5 @@ launch.json
 .flutter-plugins-*
 
 coverage
+config.bat
+node_modules
